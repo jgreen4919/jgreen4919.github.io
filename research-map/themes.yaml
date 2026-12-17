@@ -1,16 +1,29 @@
-# Themes for the research map on the Publications page. Every key in papers.yaml (the filenames in
-# _publications/, without .md) goes into exactly one theme. Related themes sit next to each other on
-# the ring, in the order listed here.
+# Themes for the research map on the Publications page. Every key in papers.yaml goes into exactly
+# one theme (run `python3 research-map/from_cv.py` to see the keys). Related themes sit next to each
+# other on the ring, in the order listed here.
 
 themes:
   - name: News and misinformation online
     color: '#0b4f6c'
-    papers: [2025-cosharing-misinfo, 2025-curation-bubbles, 2023-users-choose-engage,
+    papers: [2025-cosharing-misinfo, 2025-curation-bubbles, 2024-post-january-6th, 2023-users-choose-engage,
              2022-election-misinformation-turnout-georgia-runoff]
-  - name: Political talk and representation
+  - name: Elite rhetoric and ideology
     color: '#c2563f'
-    papers: [2025-rhetorical-what-goes-with-what, 2025-meet-the-press, 2023-inequalities-online-representation,
-             2023-something-to-run-for]
+    papers: [2026-political-pundits-maintenance, 2025-meet-the-press, 2025-rhetorical-what-goes-with-what,
+             2024-cross-platform-partisan, 2020-elusive-consensus-polarization]
+  - name: Candidates and representation
+    color: '#b07d1a'
+    papers: [2024-campaign-principal-agent, 2023-inequalities-online-representation, 2023-something-to-run-for,
+             2020-it-takes-motive, 2016-need-translational-science]
+  - name: Race, voting and democracy
+    color: '#5a5ea8'
+    papers: [2024-guns-democracy-anti, 2024-social-disruption-gun, 2024-divisive-or-descriptive,
+             2024-cost-sensitivity-partisan, 2023-strategic-discrimination-2020, 2021-race-stop-at,
+             2019-floating-policy-voters, 2019-differential-effects-economic]
+  - name: Science, health and COVID-19
+    color: '#2f7f7a'
+    papers: [2026-representation-science-trust, 2024-covid-19-spillover, 2023-media-use-vaccine,
+             2023-depressive-symptoms-conspiracy, 2023-using-general-messages]
   - name: Methods for text and experiments
     color: '#5f8a3a'
     papers: [2024-attitudes-open-endeds, 2023-machine-learning-for-experiments]
@@ -18,7 +31,11 @@ themes:
 # Links come from the words papers share. Fix them by hand where the words mislead (all optional).
 # cut: [paper, paper]          add: [paper, paper, why]
 cut: []
-add: []
+add:
+  - [2026-political-pundits-maintenance, 2025-rhetorical-what-goes-with-what, political pundits and ideology]
+  - [2024-guns-democracy-anti, 2024-social-disruption-gun, pandemic gun buyers]
+  - [2020-it-takes-motive, 2023-something-to-run-for, stated motives and candidate emergence]
 
 # Words so common across these papers that they say nothing about topic.
-ignore_words: [political, politics, find, social, sciences, users, user]
+ignore_words: [political, politics, find, findings, social, sciences, users, user, data, analysis,
+               american, americans, united, states, public]

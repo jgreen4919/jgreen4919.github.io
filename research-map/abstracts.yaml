@@ -1,0 +1,224 @@
+# Abstracts for papers in the CV that have no file in _publications/, keyed by DOI.
+# Fetched from OpenAlex by `from_cv.py --fetch`; edit freely. Optional per paper:
+#   handle: short label shown when pointing at the dot
+#   doi:    the right DOI, if the CV's is wrong (used for the link and the fetch)
+
+10.1007/s11109-026-10156-5:
+  title: Political Pundits and the Maintenance of Ideological Coalitions
+  abstract: ''
+  handle: Pundits and ideological coalitions
+10.1038/s41562-025-02358-4:
+  title: Representation in Science and Trust in Scientists in the United States
+  abstract: American scientists are notably unrepresentative of the population. The disproportionately
+    small number of scientists who are women, Black, Hispanic or Latino, from rural areas, religious,
+    and from lower socioeconomic backgrounds has consequences. Specifically, it means that, relative to
+    their counterparts, individuals who identify as such are more dissimilar and more socially distant
+    from scientists. These individuals, in turn, have less trust in scientists, which has palpable implications
+    for health decisions and, potentially, mortality. Increasing the presence of underrepresented groups
+    among scientists can increase trust, highlighting a vital benefit of diversifying science. This means
+    expanding representation across several divides—not just gender and race but also rurality and socioeconomic
+    circumstances.
+  handle: Representation in science and trust in scientists
+10.1038/s41586-024-07524-8:
+  title: Post-January 6th deplatforming reduced the reach of misinformation on Twitter
+  abstract: ''
+  handle: Post-January 6th deplatforming
+10.1177/10659129241249662:
+  title: 'Guns and Democracy: Anti-System Attitudes, Protest, and Support for Violence Among Pandemic
+    Gun-Buyers'
+  abstract: The last decade has given rise to substantial concern about democratic backsliding in the
+    U.S. Manifestations include decreased trust in government, conspiratorial beliefs, contentious protests,
+    and support for political violence. Surprisingly, prior work has not explored how these attitudes
+    and behaviors relate to gun-buying, an action that provides people with the means to challenge the
+    state. We address this topic by focusing on the unprecedented gun-buying surge during the COVID-19
+    pandemic. Using a survey with over 32,000 respondents, we find that—relative to pre-existing gun owners
+    (who did not buy during the pandemic) and the non-gun-owning public—pandemic gun-buyers are more likely
+    to distrust government, believe in conspiracies, protest, and support political violence. These anti-government
+    views and protest behaviors are especially likely among those who bought guns for political reasons.
+    Our findings highlight a crucial dynamic underlying the recent spike in gun sales with consequences
+    for American democracy.
+  handle: Guns and Democracy
+10.1177/1065912924123668:
+  title: Cross-Platform Partisan Positioning in Congressional Speech
+  abstract: Legislative activity—whether votes or communications—is often represented in a single partisan
+    or ideological dimension. But as lawmakers communicate in various venues (e.g., traditional, direct,
+    or social media), the extent to which these estimates are interchangeable—reflecting a common underlying
+    dimension—is unclear. We estimate a partisan dimension in members’ tweets, Facebook posts, e-newsletters,
+    press releases, and one-minute House floor speeches for the 116th U.S. Congress and test the extent
+    to which representations remain consistent across different venues. We find that while Democrats are
+    consistently separable from Republicans, members’ relative intra-party positions frequently shift
+    between venues. This is likely driven by differences in the affordances and audiences present in each
+    venue, as venues with more nationalized audiences (such as social media) show higher levels of rhetorical
+    polarization than venues with more local audiences (e-newsletters). These results suggest that the
+    level of polarization we observe depends on where we look, and that the scholars of congressional
+    communication should explicitly consider the input they use to measure partisanship.
+  doi: 10.1177/10659129241236685
+10.1007/s13412-024-00897-2:
+  title: Cost Sensitivity, Partisan Cues, and Support for the Green New Deal
+  abstract: Opponents of climate policy proposals frequently ground their objections in terms of costs.
+    However, it is unclear whether these objections are persuasive to voters considering whether to support
+    such programs. Not only do people have difficulties in understanding large numbers, partisans in particular
+    may place more weight on the originator of a given proposal – supporting it if their own party proposed
+    it, and opposing it otherwise. We test these dynamics using a survey experiment that varied the costs
+    associated with real-world climate policy proposals attributed to each of the two major U.S. political
+    parties, compared to a control group where no cost was made salient. We find little evidence that
+    citizens are systematically sensitive to program cost, and that partisans tend to prefer policies
+    proposed by their own party. The results provide reason for skepticism that cost-based objections
+    to climate spending programs are persuasive at scale, after accounting for partisan cue-taking.
+  handle: Support for the Green New Deal
+10.1007/s11109-022-09836-9:
+  title: 'Campaign Principal-Agent Problems: Volunteers as Faithful and Representative Agents'
+  abstract: ''
+  handle: Campaign volunteers as agents
+10.1093/poq/nfad059:
+  title: Covid-19 Spillover Effects onto General Vaccine Attitudes
+  abstract: Even amid the unprecedented public health challenges attributable to the COVID-19 pandemic,
+    opposition to vaccinating against the novel coronavirus has been both prevalent and politically contentious
+    in American public life. In this paper, we theorize that attitudes toward COVID-19 vaccination might
+    “spill over” to shape attitudes toward “postpandemic” vaccination programs and policy mandates for
+    years to come. We find this to be the case using evidence from a large, original panel study, as well
+    as two observational surveys, conducted on American adults during the pandemic. Specifically, we observe
+    evidence of COVID-19 vaccine spillover onto general vaccine skepticism, flu shot intention, and attitudes
+    toward hypothetical vaccines (i.e., vaccines in development), which do not have preexisting attitudinal
+    connotations. Further, these spillover effects vary by partisanship and COVID-19 vaccination status,
+    with the political left and those who received two or more COVID-19 vaccine doses becoming more provaccine,
+    while the political right and the unvaccinated became more anti-vaccine. Taken together, these results
+    point to the salience and politicization of the COVID-19 vaccine impacting non-COVID vaccine attitudes.
+    We end by discussing the implications of this study for effective health messaging.
+  handle: COVID-19 spillover onto vaccine attitudes
+10.1017/rep.2023.39:
+  title: Divisive or Descriptive? How Americans Understand Critical Race Theory
+  abstract: Critical Race Theory (CRT) has become a flashpoint of elite political discord, yet how Americans
+    actually perceive CRT is unclear. We theorize that Republican elites utilized a strong framing strategy
+    to re-define CRT as an “empty signifier” representing broader racial and cultural grievances. Using
+    a survey and a pre-registered experiment among U.S. adults (N = 19,060), we find that this strategy
+    worked. Republicans exhibit more familiarity with CRT and hold more negatively valenced (and wide
+    ranging) sentiments toward CRT, relative to Democrats. Moreover, compared to teaching the legacy of
+    racism in schools, Republicans are significantly more opposed to teaching CRT while Democrats express
+    greater uncertainty. Our findings suggest that by framing CRT as a broad term that envelopes many
+    grievances (including those beyond the scope of CRT), Republican elites have shaped a subset of Americans’
+    understanding of and attitudes toward CRT.
+  handle: How Americans understand Critical Race Theory
+10.1017/S1537592722003322:
+  title: Social Disruption, Gun Buying, and Anti-System Beliefs
+  abstract: Gun ownership is a highly consequential political behavior. It often signifies a belief about
+    the inadequacy of state-provided security and leads to membership in a powerful political constituency.
+    As a result, it is important to understand why people buy guns and how shifting purchasing patterns
+    affect the composition of the broader gun-owning community. We address these topics by exploring the
+    dynamics of the gun-buying spike that took place during the COVID-19 pandemic, which was one of the
+    largest in American history. We find that feelings of diffuse threat prompted many individuals to
+    buy guns. Moreover, we show that new gun owners, even more than buyers who already owned guns, exhibit
+    strong conspiracy and anti-system beliefs. These findings have substantial consequences for the subsequent
+    population of gun owners and provide insight into how social disruptions can alter the nature of political
+    groups.
+10.1093/pnasnexus/pgad146:
+  title: Media Use and Vaccine Resistance
+  abstract: Public health requires collective action-the public best addresses health crises when individuals
+    engage in prosocial behaviors. Failure to do so can have dire societal and economic consequences.
+    This was made clear by the disjointed, politicized response to COVID-19 in the United States. Perhaps
+    no aspect of the pandemic exemplified this challenge more than the sizeable percentage of individuals
+    who delayed or refused vaccination. While scholars, practitioners, and the government devised a range
+    of communication strategies to persuade people to get vaccinated, much less attention has been paid
+    to where the unvaccinated could be reached. We address this question using multiple waves of a large
+    national survey as well as various secondary data sets. We find that the vaccine resistant seems to
+    predictably obtain information from conservative media outlets (e.g. Fox News) while the vaccinated
+    congregate around more liberal outlets (e.g. MSNBC). We also find consistent evidence that vaccine-resistant
+    individuals often obtain COVID-19 information from various social media, most notably Facebook, rather
+    than traditional media sources. Importantly, such individuals tend to exhibit low institutional trust.
+    While our results do not suggest a failure of sites such as Facebook's institutional COVID-19 efforts,
+    as the counterfactual of no efforts is unknown, they do highlight an opportunity to reach those who
+    are less likely to take vital actions in the service of public health.
+10.1093/poq/nfac051:
+  title: Strategic Discrimination in the 2020 Democratic Primary
+  abstract: Primary voters frequently support the candidates they think have a greater chance of winning
+    the general election over the candidates who most closely reflect their policy preferences—a perception
+    referred to as “electability.” While electability is typically taken to mean ideological moderation,
+    recent research highlights the potential for candidates’ demographic characteristics to affect such
+    perceptions. Using a conjoint experiment conducted with a sample of nearly 3,000 likely Democratic
+    primary voters in June 2019, we show that women and candidates of color were seen as less electable
+    than their white, male counterparts despite being preferred more frequently, holding policy stances
+    and general election strategies constant. These effects were independent of respondents’ hostile sexism
+    and racial resentment, and mediation analysis indicates that electability concerns reduced overall
+    support for women and candidates of color. The results replicate and extend recent findings related
+    to “strategic discrimination” in the US electorate.
+  handle: Strategic discrimination in the 2020 primary
+10.1002/acp.4011:
+  title: Depressive Symptoms and Conspiracy Beliefs
+  abstract: Conspiratorial beliefs can endanger individuals and societies by increasing the likelihood
+    of harmful behaviors such as the flouting of public health guidelines. While scholars have identified
+    various correlates of conspiracy beliefs, one factor that has received scant attention is depressive
+    symptoms. We use three large surveys to explore the connection between depression and conspiracy beliefs.
+    We find a consistent association, with the extent of the relationship depending on individual and
+    situational factors. Interestingly, those from relatively advantaged demographic groups (i.e., White,
+    male, high income, educated) exhibit a stronger relationship between depression and conspiracy beliefs
+    than those not from such groups. Furthermore, situational variables that ostensibly increase stress—such
+    as having COVID‐19 or parenting during COVID‐19—exacerbate the relationship while those that seem
+    to decrease stress, such as social support, vitiate it. The results provide insight about the development
+    of targeted interventions and accentuate the need for theorizing about the mechanisms that lead depression
+    to correlate with conspiracy beliefs.
+10.1017/S0007123422000424:
+  title: Using General Messages to Persuade on a Politicized Scientific Issue
+  abstract: 'Politics and science have become increasingly intertwined. Salient scientific issues, such
+    as climate change, evolution, and stem-cell research, become politicized, pitting partisans against
+    one another. This creates a challenge of how to effectively communicate on such issues. Recent work
+    emphasizes the need for tailored messages to specific groups. Here, we focus on whether generalized
+    messages also can matter. We do so in the context of a highly polarized issue: extreme COVID-19 vaccine
+    resistance. The results show that science-based, moral frame, and social norm messages move behavioral
+    intentions, and do so by the same amount across the population (that is, homogeneous effects). Counter
+    to common portrayals, the politicization of science does not preclude using broad messages that resonate
+    with the entire population.'
+  handle: General messages on a politicized scientific issue
+10.1002/polq.13168:
+  title: Does Race Stop at the Water's Edge? Elites, the Public, and Support for Foreign Intervention
+    among White U.S. Citizens over Time
+  abstract: ''
+  handle: Does Race Stop at the Water's Edge?
+10.1177/1065912920933668:
+  title: 'It Takes a Motive: Communal and Agentic Articulated Interest and Candidate Emergence'
+  abstract: More women ran for office in 2018 than any previous election year. This represents progress
+    toward parity, but it remains unclear whether this surge in women’s political ambition signals an
+    easing of the candidate emergence path, which has typically favored men. We leverage over ten thousand
+    intake forms of prospective candidates provided by Run for Something, a candidate recruitment nonprofit
+    founded in 2017, to examine patterns in candidate emergence based on articulated interest through
+    the lens of “communion” and “agency,” two basic behavioral orientations with gendered significance.
+    We find that differences in articulated interest along the dimensions of communion and agency are
+    greater between candidates and noncandidates than they are between men and women, supporting previous
+    findings of similarities in men and women who emerge as candidates. Our results suggest the candidate
+    emergence path is still easier for women (and men) whose motives are congruent with agency, and therefore
+    the “masculine ethos” of politics.
+  handle: It Takes a Motive
+10.1126/sciadv.abc2717:
+  title: 'Elusive Consensus: Polarization in Elite Communication on the COVID-19 Pandemic'
+  abstract: Cues sent by political elites are known to influence public attitudes and behavior. Polarization
+    in elite rhetoric may hinder effective responses to public health crises, when accurate information
+    and rapid behavioral change can save lives. We examine polarization in cues sent to the public by
+    current members of the U.S. House and Senate during the onset of the COVID-19 pandemic, measuring
+    polarization as the ability to correctly classify the partisanship of tweets' authors based solely
+    on the text and the dates they were sent. We find that Democrats discussed the crisis more frequently-emphasizing
+    threats to public health and American workers-while Republicans placed greater emphasis on China and
+    businesses. Polarization in elite discussion of the COVID-19 pandemic peaked in mid-February-weeks
+    after the first confirmed case in the United States-and continued into March. These divergent cues
+    correspond with a partisan divide in the public's early reaction to the crisis.
+  handle: Elusive Consensus
+10.1016/j.electstud.2019.03.004:
+  title: Floating Policy Voters in the 2016 U.S. Presidential Election
+  abstract: ''
+  handle: Floating policy voters in 2016
+10.1017/S1537592718003365:
+  title: The Differential Effects of Economic Conditions and Racial Attitudes in the Election of Donald
+    Trump
+  abstract: Debates over the extent to which racial attitudes and economic distress explain voting behavior
+    in the 2016 election have tended to be limited in scope, focusing on the extent to which each factor
+    explains white voters’ two-party vote choice. This limited scope obscures important ways in which
+    these factors could have been related to voting behavior among other racial sub-groups of the electorate,
+    as well as participation in the two-party contest in the first place. Using the vote-validated 2016
+    Cooperative Congressional Election Survey, merged with economic data at the ZIP code and county levels,
+    we find that racial attitudes strongly explain two-party vote choice among white voters—in line with
+    a growing body of literature. However, we also find that local economic distress was strongly associated
+    with non-voting among people of color, complicating direct comparisons between racial and economic
+    explanations of the 2016 election and cautioning against generalizations regarding causal emphasis.
+  handle: Economic conditions, racial attitudes and Trump
+10.1126/science.aal3900:
+  title: The need for a translational science of democracy
+  abstract: The political science community should focus on how to foster the health of democracy
+  handle: A translational science of democracy

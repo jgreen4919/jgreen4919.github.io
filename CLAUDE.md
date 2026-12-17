@@ -56,7 +56,7 @@ npm run build:js   # uglify/concat JS into assets/js/main.min.js
 
 **New publication:** Create `_publications/YYYY-short-title.md` with front matter including `title`, `collection`, `permalink`, `date`, `venue`, etc. Follow existing files as templates.
 
-Then add its key (the filename without `.md`) to a theme in `research-map/themes.yaml` and run `bash research-map/update.sh` to rebuild the research map shown on the Publications page (see `research-map/README.md`).
+The research map on the Publications page is built from the CV's Political Science publications (`files/cv_current.tex`), not from `_publications/`. After adding a paper to the CV, run `python3 research-map/from_cv.py --fetch`, add the new key to a theme in `research-map/themes.yaml`, and run `bash research-map/update.sh` (see `research-map/README.md`).
 
 **New teaching entry:** Create `_teaching/NN-course-name.md` with numeric prefix for ordering.
 
