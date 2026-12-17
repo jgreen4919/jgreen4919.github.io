@@ -1,6 +1,7 @@
 ---
 title: "The Rhetorical 'What Goes with What': Political Pundits and the Discursive Superstructure of Ideology in U.S. Politics"
 collection: publications
+map_handle: "The rhetorical 'what goes with what'"
 permalink: /publication/2025-rhetorical-what-goes-with-what
 excerpt: "Uses a sample of political pundits on Twitter to identify ideological structure in political discourse."
 date: 2025-02-15

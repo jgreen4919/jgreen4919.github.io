@@ -1,6 +1,7 @@
 ---
 title: "Something to Run For: Stated Motives as Indicators of Candidate Emergence"
 collection: publications
+map_handle: "Something to Run For"
 permalink: /publication/2023-something-to-run-for
 excerpt: "Finds that prospective candidates for state and local office who articulated their interest in localized and goal-congruent terms were likelier to actually run for office than those who articulated their interest in more general or nationalized terms."
 date: 2023-06-09

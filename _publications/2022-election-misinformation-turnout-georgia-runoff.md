@@ -1,6 +1,7 @@
 ---
 title: "Online Engagement with 2020 Election Misinformation and Turnout in the 2021 Georgia Runoff Election"
 collection: publications
+map_handle: "Election misinformation and Georgia runoff turnout"
 permalink: /publication/2022-election-misinformation-turnout-georgia-runoff
 excerpt: "Finds relationships between public engagement with 2020 election conspiracy theories on Twitter and turnout in the 2021 Georgia runoff election."
 date: 2022-08-16

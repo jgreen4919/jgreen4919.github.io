@@ -1,6 +1,7 @@
 ---
 title: "Using co-sharing to identify use of mainstream news for promoting potentially misleading narratives"
 collection: publications
+map_handle: "Mainstream news in misleading narratives"
 permalink: /publication/2025-cosharing-misinfo
 excerpt: "Uses co-sharing behavior and narrative extraction to identify cases of true information from reliable sources being strategically repurposed to promote potentially misleading narratives."
 date: 2025-06-10

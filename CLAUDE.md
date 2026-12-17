@@ -56,6 +56,8 @@ npm run build:js   # uglify/concat JS into assets/js/main.min.js
 
 **New publication:** Create `_publications/YYYY-short-title.md` with front matter including `title`, `collection`, `permalink`, `date`, `venue`, etc. Follow existing files as templates.
 
+Then add its key (the filename without `.md`) to a theme in `research-map/themes.yaml` and run `bash research-map/update.sh` to rebuild the research map shown on the Publications page (see `research-map/README.md`).
+
 **New teaching entry:** Create `_teaching/NN-course-name.md` with numeric prefix for ordering.
 
 **New note/post:** Create `_posts/YYYY-MM-DD-title.md`.

@@ -11,6 +11,8 @@ author_profile: true
 
 {% include base_path %}
 
+<script src="{{ base_path }}/assets/js/research-map.js"></script>
+
 {% for post in site.publications reversed %}
   {% include archive-single.html %}
 {% endfor %}

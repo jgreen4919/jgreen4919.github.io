@@ -173,6 +173,7 @@ exclude:
   - tmp
   - vendor
   - "files/*.tex"
+  - research-map
 keep_files:
   - .git
   - .svn

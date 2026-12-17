@@ -2,6 +2,7 @@
 title: "Users choose to engage with more partisan news than they are exposed to on Google
 Search"
 collection: publications
+map_handle: "Partisan news on Google Search"
 permalink: /publication/2023-users-choose-engage
 excerpt: "Finds limited evidence that users' search results systematically differ by user partisanship, but stronger evidence that users' engagement with search results does."
 date: 2023-05-24

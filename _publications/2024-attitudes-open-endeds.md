@@ -1,6 +1,7 @@
 ---
 title: "Categorizing Topics Versus Inferring Attitudes: A Theory and Method for Analyzing Open-ended Survey Responses"
 collection: publications
+map_handle: "Inferring attitudes from open-ended responses"
 permalink: /publication/2024-attitudes-open-endeds
 excerpt: "A theory and method for inferring attitudes in open-ended survey responses and other short text documents."
 date: 2024-12-31

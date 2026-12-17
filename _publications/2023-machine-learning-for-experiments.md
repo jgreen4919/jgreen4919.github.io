@@ -1,6 +1,7 @@
 ---
 title: "Machine Learning for Experiments in the Social Sciences"
 collection: publications
+map_handle: "Machine Learning for Experiments"
 permalink: /publication/2023-machine-learning-for-experiments
 excerpt: "A practical introduction to machine learning for readers who are familiar with experiments."
 date: 2023-03-21

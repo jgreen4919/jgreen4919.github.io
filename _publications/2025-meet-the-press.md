@@ -1,6 +1,7 @@
 ---
 title: "Meet the Press: Gendered Conversational Norms in Televised Political Discussions"
 collection: publications
+map_handle: "Meet the Press"
 permalink: /publication/2025-meet-the-press
 excerpt: "Testing relationships between gender composition, conversational norms, and participatory equality in televised political discussions."
 date: 2025-02-01

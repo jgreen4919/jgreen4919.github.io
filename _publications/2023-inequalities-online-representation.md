@@ -1,6 +1,7 @@
 ---
 title: "Inequalities in Online Representation: Who follows their own member of Congress on Twitter?"
 collection: publications
+map_handle: "Who follows their member of Congress on Twitter?"
 permalink: /publication/2023-inequalities-online-representation
 excerpt: "Finds that Twitter users who follow their own member of Congress are older, live in wealthier areas of their district, and are more politically and demographically similar to the member than users who do not.\n\n- <i>Recipient of the 2024 Best Article award from the Information Technology & Politics section of the American Political Science Association</i>."
 date: 2023-12-15

@@ -1,0 +1,24 @@
+# Themes for the research map on the Publications page. Every key in papers.yaml (the filenames in
+# _publications/, without .md) goes into exactly one theme. Related themes sit next to each other on
+# the ring, in the order listed here.
+
+themes:
+  - name: News and misinformation online
+    color: '#0b4f6c'
+    papers: [2025-cosharing-misinfo, 2025-curation-bubbles, 2023-users-choose-engage,
+             2022-election-misinformation-turnout-georgia-runoff]
+  - name: Political talk and representation
+    color: '#c2563f'
+    papers: [2025-rhetorical-what-goes-with-what, 2025-meet-the-press, 2023-inequalities-online-representation,
+             2023-something-to-run-for]
+  - name: Methods for text and experiments
+    color: '#5f8a3a'
+    papers: [2024-attitudes-open-endeds, 2023-machine-learning-for-experiments]
+
+# Links come from the words papers share. Fix them by hand where the words mislead (all optional).
+# cut: [paper, paper]          add: [paper, paper, why]
+cut: []
+add: []
+
+# Words so common across these papers that they say nothing about topic.
+ignore_words: [political, politics, find, social, sciences, users, user]
